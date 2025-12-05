@@ -11,7 +11,7 @@ class HomeView extends GetView<HomeController> {
     double heightDevice = MediaQuery.of(context).size.height;
     double paddingTop = MediaQuery.of(context).padding.top;
     double paddingBottom = MediaQuery.of(context).padding.bottom;
-
+    
     AppBar myAppBar(){
       return AppBar(
         title: Text("HOME"),
