@@ -11,12 +11,153 @@ class HomeView extends GetView<HomeController> {
     double heightDevice = MediaQuery.of(context).size.height;
     double paddingTop = MediaQuery.of(context).padding.top;
     double paddingBottom = MediaQuery.of(context).padding.bottom;
+
+    AppBar myAppBar(){
+      return AppBar(
+        title: Text("HOME"),
+      );
+    }
+
+    double heightBody = heightDevice - myAppBar().preferredSize.height - paddingTop;
+
     return Scaffold(
-      body: Container(
-        margin: EdgeInsets.only(top: paddingTop, bottom: paddingBottom),
-        width: widthDevice * 0.5,
-        height: heightDevice - paddingTop - paddingBottom,
-        color: Colors.blue,
+      appBar: myAppBar(),
+      body: Wrap(
+        direction: Axis.vertical,
+        children: [
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+          Container(
+            margin: EdgeInsets.all(10),
+            width: widthDevice * 0.15,
+            height: 35,
+            color: Colors.blue,
+          ),
+        ],
       ),
     );
   }
